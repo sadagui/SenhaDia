@@ -1,9 +1,8 @@
-const CACHE_NAME = 'senha-do-dia-v1';
+const CACHE_NAME = 'senha-do-dia-v2';
 const ASSETS = [
   './',
   './index.html',
-  './manifest.json',
-  './icon.svg'
+  './manifest.json'
 ];
 
 self.addEventListener('install', (event) => {
